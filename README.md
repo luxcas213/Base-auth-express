@@ -26,9 +26,6 @@ npm install prisma @prisma/client
 ```bash
 # Herramientas de desarrollo
 npm install --save-dev nodemon
-
-# Alternativa más completa con herramientas adicionales
-npm install --save-dev nodemon jest supertest
 ```
 
 ## 🗄️ Configuración de Prisma
